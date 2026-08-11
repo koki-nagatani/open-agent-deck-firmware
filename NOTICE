@@ -1,0 +1,22 @@
+Open Agent Deck Firmware
+Copyright 2026 Open Agent Deck contributors
+
+This repository contains firmware source derived from QMK Firmware and the
+Handyman v2 firmware.
+
+Upstream project: Handyman v2
+Source: https://github.com/Taro-Hayashi/Handyman-v2
+Reviewed source revision: 399e20dff1551c1e30da248661502b9ee2cbf47f
+Imported path: qmk_firmware/keyboards/handyman_v2
+Repository path: keyboards/handyman_v2
+Copyright notices in reviewed files include:
+  Copyright 2025 Hayashi (@w_vwbw)
+  Copyright 2012-2018 Jun Wako, Jack Humbert, Yiancar
+
+Upstream project: QMK Firmware
+Source: https://github.com/qmk/qmk_firmware
+Pinned build revision: 0456ffb38e67160e2c59a91ab00f424d3765f1f6
+
+Preserve file-level copyright and SPDX notices when modifying or updating
+upstream files. Update this NOTICE with exact revisions, paths, and any
+additional upstream projects before distributing source or firmware binaries.
